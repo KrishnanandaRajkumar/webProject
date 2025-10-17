@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colored Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        table {
+            border-collapse: separate;
+            border-spacing: 5px;
+            border: 3px solid #2c7873;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 10px;
+            max-width: 600px;
+        }
+
+        .header {
+            background-color: #2c7873;
+            color: white;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            padding: 15px;
+        }
+
+        .footer {
+            background-color: #2c7873;
+            color: white;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 15px;
+        }
+
+        td {
+            border: 2px solid #333;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            width: 70px;
+            height: 60px;
+            padding: 10px;
+        }
+
+        .cream {
+            background-color: #faf8e8;
+            color: #333;
+        }
+
+        .green {
+            background-color: #a4c28f;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td colspan="6" class="header">Table Title</td>
+        </tr>
+        <tr>
+            <td class="cream">1</td>
+            <td class="cream">2</td>
+            <td class="cream">3</td>
+            <td class="cream">4</td>
+            <td class="cream">5</td>
+            <td class="cream">6</td>
+        </tr>
+        <tr>
+            <td colspan="3" class="green">7</td>
+            <td colspan="3" class="green">8</td>
+        </tr>
+        <tr>
+            <td rowspan="2" class="green">9</td>
+            <td class="cream">10</td>
+            <td rowspan="2" class="green">11</td>
+            <td class="cream">12</td>
+            <td rowspan="2" class="green">13</td>
+            <td class="cream">14</td>
+        </tr>
+        <tr>
+            <td class="cream">15</td>
+            <td class="cream">16</td>
+            <td class="cream">17</td>
+        </tr>
+        <tr>
+            <td class="cream">18</td>
+            <td class="cream">19</td>
+            <td class="cream">20</td>
+            <td class="cream">21</td>
+            <td class="cream">22</td>
+            <td class="cream">23</td>
+        </tr>
+        <tr>
+            <td class="cream">24</td>
+            <td colspan="4" rowspan="3" class="green">25</td>
+            <td class="cream">25</td>
+        </tr>
+        <tr>
+            <td class="cream">26</td>
+            <td class="cream">27</td>
+        </tr>
+        <tr>
+            <td class="cream">28</td>
+            <td class="cream">29</td>
+        </tr>
+        <tr>
+            <td colspan="6" class="footer">Table footnote</td>
+        </tr>
+    </table>
+</body>
+</html>
